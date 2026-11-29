@@ -1,0 +1,24 @@
+# Local research notes
+/公开成果核查.md
+
+# Lean, Python and solver outputs
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+__pycache__/
+*.pyc
+.venv/
+*.cnf
+*.lrat
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional certificate regeneration
+/FiveColumnCertificate.regenerated.lean
